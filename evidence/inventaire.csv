@@ -1,0 +1,13 @@
+fichier,page_pdf_source,figure,description,sha256
+01-infrastructure/ubuntu-lvm.png,19,4.2,Installation Ubuntu et stockage LVM,87740703af2fea04273f724b7f11f97647eab9c9546ba979d151973c94139b50
+01-infrastructure/service-gunicorn.png,26,5.8,Service Gunicorn du primaire actif,5efa3d3a0e33d17459f13f5566b0dbb3b7427ebaac5ac1a7b2c1fb4f28c4ebc1
+02-replication/tls-streaming.png,25,5.6,TLS observé sur la connexion de réplication,eab6ecad411d0e36c1a410ef85239045046bc98ed6af162be4b5d66c6a73aab2
+02-replication/controle-final.png,51,9.15,Flux asynchrone chiffré et retard de rejeu observé de 0 octet,d1381511f17508433a63845ba93374b7b838ee0902566d80eaed92d838e8959b
+03-security/role-consultation.png,41,8.2,Modifications refusées au compte de consultation sur le primaire,4a8998f14fbe7d1fdd25ddc6175908abc4adfb89b588482f7fe42833d3ce36ac
+04-backup-restore/sauvegarde-verifiee.png,30,6.6,Sauvegarde terminée et manifeste SHA-256 produit,316a947a51d89a5eb261f45d213d275c408b99aefb0a1044dcacc9b35160d390
+04-backup-restore/restauration-isolee.png,32,6.10,Restauration mesurée sur le cluster de test,4ff9a4e329700e4d307684f5d51a38395f2a91b30f53c7bae6699b4bab518f4b
+05-failover/basculement-semi-automatique.png,38,7.5,Promotion après confirmation opérateur et durée interne de 19 secondes,5edcfb3918da05c8a591615e0f5fc62241ddc8efbb3c7e7e34a12f1b52f16d77
+06-emergency-dashboard/replica-avant-incident.png,42,8.3,Tableau de bord du réplica avant la panne,fcbd92eb75b0579b3ecb72b2e8da0fc6d61666a09232869dd5beda05b90932df
+06-emergency-dashboard/replica-pendant-incident.png,46,9.3,Consultation en lecture seule pendant l'arrêt du primaire,c01cfe41d6cb41eace4c2f6864fcbfc23e5e96aff69a94c4848a0ff3782ba027
+07-offline-continuity/export-reussi.png,43,8.4,Le service du kit d'urgence a terminé avec succès,0b30ad0cf65b9d2e1879765d97bf9f853e34a43b48b94075b7fce5bf6f9fc104
+07-offline-continuity/timer-export.png,44,8.6,Timer d'export à 15 minutes en attente,46ac507343c117e14cc36b3826e6d3e92c14eba3c408fe63e110877a639d7d2c

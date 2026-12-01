@@ -1,0 +1,17 @@
+[Unit]
+Description=Clinic Emergency Medical PDF Export
+After=postgresql@16-main.service
+Requires=postgresql@16-main.service
+
+[Service]
+Type=oneshot
+User=clinicweb
+Group=clinicweb
+EnvironmentFile=/etc/clinic-app.env
+WorkingDirectory=/opt/clinic-app
+ExecStart=/usr/bin/python3 /opt/clinic-app/export_emergency_pdf.py
+StateDirectory=clinic-emergency
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true

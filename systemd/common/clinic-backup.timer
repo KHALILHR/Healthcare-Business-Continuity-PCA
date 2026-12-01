@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Clinic PostgreSQL Backup
+
+[Timer]
+OnCalendar=*-*-* 02:00:00 UTC
+Persistent=true
+Unit=clinic-backup.service
+
+[Install]
+WantedBy=timers.target

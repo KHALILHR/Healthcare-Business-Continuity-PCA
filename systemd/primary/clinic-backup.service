@@ -1,0 +1,13 @@
+[Unit]
+Description=Clinic PostgreSQL Backup
+After=postgresql@16-main.service
+Requires=postgresql@16-main.service
+
+[Service]
+Type=oneshot
+User=postgres
+Group=postgres
+ExecStart=/bin/bash /usr/local/bin/clinic-backup.sh
+NoNewPrivileges=true
+PrivateTmp=true
+

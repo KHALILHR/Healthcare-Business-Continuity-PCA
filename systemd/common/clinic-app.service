@@ -1,0 +1,20 @@
+[Unit]
+Description=Clinic PCA Web Application
+After=network-online.target postgresql@16-main.service
+Wants=network-online.target
+
+[Service]
+User=clinicweb
+Group=clinicweb
+WorkingDirectory=/opt/clinic-app
+EnvironmentFile=/etc/clinic-app.env
+
+ExecStart=/usr/bin/gunicorn --workers 2 --bind ${APP_BIND} app:app
+
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
